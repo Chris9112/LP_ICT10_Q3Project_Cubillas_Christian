@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Account Creation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Account</a>
+    <a href="team.html">Team Checker</a>
+    <a href="players.html">Players</a>
+</nav>
+
+<div class="container">
+    <h1>Create Your Account</h1>
+
+    <div class="form-box">
+        <form action="team.html">
+            <label>Username</label>
+            <input type="text" placeholder="Enter username" name="username" required>
+            <small>Username must be at least 7 characters long</small>
+
+            <label>Password</label>
+            <input type="password" placeholder="Enter password" name="password" required>
+            <small>Password requirements:</small>
+            <ul style="text-align:left; font-size:13px; color:#555;">
+                <li>At least 10 characters</li>
+                <li>Must contain at least one letter</li>
+                <li>Must contain at least one number</li>
+            </ul>
+
+            <button type="submit">Create Account</button>
+        </form>
+    </div>
+</div>
+
+</body>
+</html>

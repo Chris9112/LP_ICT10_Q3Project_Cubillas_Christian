@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Intramurals Team Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Intramurals Team Checker</h1>
+    <form method="POST" action="/teamcheck">
+        <label>Are you registered online?</label>
+        <select name="registered" required>
+            <option value="yes">Yes</option>
+            <option value="no">No</option>
+        </select>
+
+        <label>Do you have medical clearance?</label>
+        <select name="medical" required>
+            <option value="yes">Yes</option>
+            <option value="no">No</option>
+        </select>
+
+        <label>Grade Level (7-10)</label>
+        <input type="number" name="grade" min="7" max="10" required>
+
+        <label>Section</label>
+        <input type="text" name="section" required>
+
+        <button type="submit">Check Eligibility</button>
+    </form>
+</div>
+</body>
+</html>
